@@ -1,6 +1,5 @@
 # RETO · Grupo Uranzu
 
-<Qué problema resuelve el proyecto, para quién y qué partes tiene, en 3-4 frases.>
 Este proyecto digitaliza y centraliza la gestión logística de Grupo Uranzu para optimizar el control de viajes, vehículos, conductores y paquetes. Está dirigido tanto al personal interno de la empresa (gestores y camioneros) como a los clientes que envían o reciben mercancías. Para ello, el sistema se divide en tres partes principales: una base de datos estructurada para organizar la información operativa, una aplicación interna para agilizar las tareas diarias y un portal web público para mejorar la comunicación y permitir el seguimiento de los envíos.
 
 ## Equipo
