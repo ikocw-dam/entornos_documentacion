@@ -1,13 +1,10 @@
 # Documentación de Programación
 
-<!-- LAB 02: sustituid lo que está entre < > y borrad estos comentarios. -->
-
 ## Clases principales
 
 | Clase | Paquete | Responsabilidad |
 | --- | --- | --- |
-| <UsuarioService> | <com.reto.servicio> | <Alta, búsqueda y baja de usuarios> |
-| <...> | <...> | <...> |
+| `Teclado` | `com.reto.app` | Lectura y validación de enteros, texto y fechas introducidos por consola |
 
 ## Cómo generar el Javadoc
 
@@ -21,9 +18,4 @@
 Alternativa desde terminal, en la raíz del repositorio:
 
 ```bash
-javadoc -d docs/programacion/javadoc -sourcepath programacion/src -subpackages <paquete-raiz> -encoding UTF-8 -charset UTF-8 -docencoding UTF-8
-```
-
-## Tareas pendientes en el código
-
-Los TODO se ven en la vista *Tasks* de Eclipse (*Window → Show View → Tasks*). La lista consolidada y clasificada está en [pendientes.md](../pendientes.md).
+javadoc -d docs/programacion/javadoc -sourcepath programacion/src -subpackages com.reto.app -encoding UTF-8 -charset UTF-8 -docencoding UTF-8
