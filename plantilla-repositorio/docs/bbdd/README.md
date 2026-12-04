@@ -26,7 +26,7 @@ Desde la raíz del repositorio:
 3. Cargar los datos de prueba:
 
    ```bash
-  mysql -u root -p Uranzu < bbdd/sql/02-datos-prueba.sql
+   mysql -u root -p Uranzu < bbdd/sql/02-datos-prueba.sql
    ```
 
 4. Comprobar:
@@ -41,4 +41,4 @@ Desde la raíz del repositorio:
 
 | Fecha | Quién | Resultado |
 | --- | --- | --- |
-| <2026-11-30> | Jon | Reconstruida sin errores |
+| 2026-11-30 | Jon | Reconstruida sin errores |

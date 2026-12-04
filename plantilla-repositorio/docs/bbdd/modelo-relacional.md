@@ -11,6 +11,7 @@ VIAJES (idViaje PK, fechaSalida, horaSalida, horaLlegada, paisOrigen FK → CIUD
 PAQUETES (idPaquete PK, peso, dimensiones, infoRemitente, nombreDest, direccionDest, idTrabajador FK → CAMIONEROS.idTrabajador)
 CAMIONEROS_CAMIONES (idTrabajador PK FK → CAMIONEROS.idTrabajador, matricula PK FK → CAMIONES.matricula, fecha PK)
 CAMIONES_VIAJES (matricula PK FK → CAMIONES.matricula, idViaje PK FK → VIAJES.idViaje)
+```
 
 ## Relaciones
 

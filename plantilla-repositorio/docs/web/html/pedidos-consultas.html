@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solicita un envío con Grupo Uranzu y consulta el estado de tus pedidos de transporte y logística.">
+    <title>Pedidos y Consultas | Grupo Uranzu</title>
+    <link rel="icon" href="../Img/favicon.png">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <!-- Cabecera principal -->
+    <header class="header">
+        <div class="logo">URANZU</div>
+        <h1>Pedidos y Consultas</h1>
+        <p>Solicita tu envío y consulta cómo va tu pedido</p>
+    </header>
+
+    <!-- Navegación principal -->
+    <nav class="nav">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="sostenibilidad.html">Sostenibilidad</a></li>
+            <li><a href="pedidos-consultas.html" class="active">Pedidos y Consultas</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        <section class="card">
+            <h2>Control de Viajes y Envíos Activos</h2>
+            <p>Consulta el estado actual de los envíos registrados en el sistema:</p>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <caption>Tabla 1: Listado de viajes activos y estado del paquete</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Cód. Viaje</th>
+                            <th scope="col">Conductor</th>
+                            <th scope="col">Vehículo</th>
+                            <th scope="col">Origen</th>
+                            <th scope="col">Destino</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>URZ-01</td>
+                            <td>Carlos Mendizábal</td>
+                            <td>Volvo FH</td>
+                            <td>Irún</td>
+                            <td>Madrid</td>
+                            <td><span class="estado en-camino">En camino</span></td>
+                        </tr>
+                        <tr>
+                            <td>URZ-02</td>
+                            <td>Elena Izaguirre</td>
+                            <td>Scania S500</td>
+                            <td>Barcelona</td>
+                            <td>París</td>
+                            <td><span class="estado entregado">Entregado</span></td>
+                        </tr>
+                        <tr>
+                            <td>URZ-03</td>
+                            <td>Mikel Etxeberria</td>
+                            <td>MAN TGX</td>
+                            <td>Valencia</td>
+                            <td>Sevilla</td>
+                            <td><span class="estado programado">Programado</span></td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">Total de viajes registrados</td>
+                            <td colspan="2">3 envíos registrados</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Cómo Funciona</h2>
+            <p>Enviar tu mercancía con Grupo Uranzu es sencillo:</p>
+
+            <ol class="pasos">
+                <li>
+                    <span class="paso-numero">1</span>
+                    <div>
+                        <h3>Rellena tu pedido</h3>
+                        <p>Indica origen, destino, tipo de mercancía y fecha de recogida en el formulario.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="paso-numero">2</span>
+                    <div>
+                        <h3>Recibe tu presupuesto</h3>
+                        <p>Te contactamos por correo o teléfono con el precio y las condiciones del servicio.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="paso-numero">3</span>
+                    <div>
+                        <h3>Recogemos la mercancía</h3>
+                        <p>Un conductor pasa a recoger tu carga en la fecha y lugar acordados.</p>
+                    </div>
+                </li>
+                <li>
+                    <span class="paso-numero">4</span>
+                    <div>
+                        <h3>Sigue tu envío</h3>
+                        <p>Consulta el estado con tu código de viaje hasta que llegue a su destino.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section class="card">
+            <h2>Realizar un Nuevo Pedido</h2>
+            <p>Rellena los datos y nos pondremos en contacto contigo para confirmar el presupuesto.</p>
+
+            <form action="#" method="post" class="formulario">
+                <div class="campo">
+                    <label for="nombre">Nombre completo / Empresa:</label>
+                    <input type="text" id="nombre" name="nombre" required autocomplete="name" placeholder="Ej: Juan Pérez">
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" required autocomplete="email" placeholder="correo@ejemplo.com">
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" required autocomplete="tel" placeholder="Ej: 600 123 456">
+                </div>
+
+                <div class="campo">
+                    <label for="fecha">Fecha de Recogida:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="campo">
+                    <label for="origen">Origen:</label>
+                    <input type="text" id="origen" name="origen" required placeholder="Ej: Irún">
+                </div>
+
+                <div class="campo">
+                    <label for="destino">Destino:</label>
+                    <input type="text" id="destino" name="destino" required placeholder="Ej: Madrid">
+                </div>
+
+                <div class="campo">
+                    <label for="tipo">Tipo de mercancía:</label>
+                    <select id="tipo" name="tipo" required>
+                        <option value="">-- Seleccionar --</option>
+                        <option value="paquetes">Paquetería estándar</option>
+                        <option value="palets">Palets industriales</option>
+                        <option value="frio">Carga refrigerada</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="peso">Peso aproximado (kg):</label>
+                    <input type="number" id="peso" name="peso" min="1" required placeholder="Ej: 250">
+                </div>
+
+                <div class="campo">
+                    <label for="bultos">Número de bultos:</label>
+                    <input type="number" id="bultos" name="bultos" min="1" required placeholder="Ej: 4">
+                </div>
+
+                <div class="campo completo">
+                    <label for="observaciones">Observaciones:</label>
+                    <textarea id="observaciones" name="observaciones" rows="4" placeholder="Indica cualquier detalle importante: horarios, mercancía frágil, dirección exacta..."></textarea>
+                </div>
+
+                <div class="campo completo campo-check">
+                    <input type="checkbox" id="privacidad" name="privacidad" required>
+                    <label for="privacidad">He leído y acepto la política de privacidad.</label>
+                </div>
+
+                <div class="campo completo">
+                    <button type="submit" class="boton">Procesar Pedido</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Zona de Cobertura</h2>
+            <p>Operamos desde Irún con rutas nacionales e internacionales:</p>
+
+            <div class="cobertura">
+                <article class="zona">
+                    <h3>España</h3>
+                    <ul>
+                        <li>País Vasco y Navarra</li>
+                        <li>Cataluña y Aragón</li>
+                        <li>Madrid y Castilla</li>
+                        <li>Comunidad Valenciana</li>
+                        <li>Andalucía</li>
+                    </ul>
+                </article>
+
+                <article class="zona">
+                    <h3>Francia</h3>
+                    <ul>
+                        <li>Aquitania y Occitania</li>
+                        <li>París e Île-de-France</li>
+                        <li>Lyon y Marsella</li>
+                    </ul>
+                </article>
+
+                <article class="zona">
+                    <h3>Resto de Europa</h3>
+                    <ul>
+                        <li>Portugal</li>
+                        <li>Alemania</li>
+                        <li>Italia</li>
+                        <li>Benelux</li>
+                    </ul>
+                </article>
+            </div>
+
+            <p class="nota">¿Tu destino no aparece en la lista? Escríbenos y estudiaremos tu envío.</p>
+        </section>
+
+        <section class="card">
+            <h2>Preguntas Frecuentes</h2>
+            <p>Resolvemos las dudas más habituales sobre nuestros envíos:</p>
+
+            <div class="faq">
+                <details>
+                    <summary>¿Cuánto tarda un envío nacional?</summary>
+                    <p>Entre 24 y 72 horas, según el destino y el tipo de mercancía.</p>
+                </details>
+
+                <details>
+                    <summary>¿Cómo sé el estado de mi pedido?</summary>
+                    <p>Consulta la tabla de viajes activos con tu código de viaje (por ejemplo, URZ-01). El estado puede ser <strong>Programado</strong>, <strong>En camino</strong> o <strong>Entregado</strong>.</p>
+                </details>
+
+                <details>
+                    <summary>¿Qué tipos de mercancía transportáis?</summary>
+                    <p>Paquetería estándar, palets industriales y carga refrigerada.</p>
+                </details>
+
+                <details>
+                    <summary>¿Realizáis envíos internacionales?</summary>
+                    <p>Sí, trabajamos rutas hacia Francia y otros países europeos. Indícanos el destino en el formulario y te daremos presupuesto.</p>
+                </details>
+
+                <details>
+                    <summary>¿Cuándo recibiré el presupuesto?</summary>
+                    <p>Nos pondremos en contacto contigo por correo o teléfono para confirmar el precio y la fecha de recogida.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <p>Empresa de Transporte y Logística</p>
+        <p>Polígono Industrial ZAISA III - Irún, Guipúzcoa</p>
+        <p>&copy; 2026 Grupo Uranzu S.L. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

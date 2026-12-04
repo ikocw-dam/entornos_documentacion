@@ -1,54 +1,70 @@
 # Estructura de la web
 
-<!-- LAB 04: sustituid lo que está entre < > y los ejemplos, y borrad estos comentarios. -->
-
 ## Guía rápida
 
-- **Ver la web:** abrir `web/index.html` en el navegador, o usar la extensión Live Server de VS Code.
-- **Cambiar colores y tipografía:** variables de `:root` en `<web/css/estilos.css>` (ver [estilos.md](estilos.md)).
-- **Añadir una página:** <crearla a partir de ... y añadir su enlace al menú de todas las páginas>.
+- **Ver la web:** abrir [html/index.html](html/index.html) en el navegador, o usar la extensión Live Server de VS Code.
+- **Cambiar colores y tipografía:** reglas CSS en [css/estilos.css](css/estilos.css) (actualmente emplea valores directos como `#d32f2f`, `#1a1a1a` y `Arial, sans-serif`, sin variables `:root`) (ver [estilos.md](estilos.md)).
+- **Añadir una página:** crearla tomando como base la estructura de cualquiera de las páginas actuales (manteniendo `<header class="header">`, `<nav class="nav">`, `<main class="container">` y `<footer class="footer">`), enlazar `../css/estilos.css` y añadir su elemento `<li><a href="...">` al menú de todas las páginas.
 
 ## Mapa de navegación
 
-<!-- Lista anidada o diagrama Mermaid. Sustituid el ejemplo. -->
-
-```mermaid
-flowchart LR
-    index[index.html] --> catalogo[catalogo.html]
-    index --> contacto[contacto.html]
-    catalogo --> detalle[detalle.html]
-    detalle --> reserva[reserva.html]
-```
+* [index.html](html/index.html) (Inicio)
+* [servicios.html](html/servicios.html) (Servicios)
+* [sostenibilidad.html](html/sostenibilidad.html) (Sostenibilidad)
+* [pedidos-consultas.html](html/pedidos-consultas.html) (Pedidos y Consultas)
+* [contacto.html](html/contacto.html) (Contacto)
 
 ## Páginas
 
 | Archivo | Finalidad | Se llega desde |
 | --- | --- | --- |
-| index.html | <Portada y acceso a las secciones> | <Todas (logo y menú)> |
-| <contacto.html> | <Formulario de contacto> | <Menú principal> |
+| [index.html](html/index.html) | Portada, presentación de Grupo Uranzu y resumen de servicios con tarifas base | Menú principal (`nav.nav`) de todas las páginas |
+| [servicios.html](html/servicios.html) | Detalle de las modalidades de envío y tabla de tarifas base | Menú principal (`nav.nav`) de todas las páginas |
+| [sostenibilidad.html](html/sostenibilidad.html) | Análisis de medidas ASG (Ambiental, Social y Gobernanza), ODS e indicadores de riesgo | Menú principal (`nav.nav`) de todas las páginas |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | Control de viajes activos, proceso de envío, formulario de nuevo pedido, cobertura y FAQ | Menú principal (`nav.nav`) de todas las páginas |
+| [contacto.html](html/contacto.html) | Datos de contacto de la empresa y formulario de consultas generales | Menú principal (`nav.nav`) de todas las páginas |
 
 ## Bloques comunes
 
-- **Cabecera:** <logo + `nav.menu-principal`>
-- **Pie:** <datos de contacto y enlaces legales>
+- **Cabecera:** `header.header` con logotipo textual (`div.logo` "URANZU"), título principal (`<h1>`) y subtítulo descriptivo (`<p>`), seguido de la barra de navegación fija `nav.nav`.
+- **Pie:** `footer.footer` con actividad de la empresa, ubicación en Polígono Industrial ZAISA III (Irún, Guipúzcoa) y aviso de copyright 2026 de Grupo Uranzu S.L.
 
 ## Componentes importantes por página
 
-<Solo lo que necesita explicación: tablas dinámicas, galerías, formularios complejos…>
+- **[index.html](html/index.html):** tarjetas informativas (`section.card`) y rejilla flexible (`div.grid-3` con `div.caja-info`) con los 4 servicios principales y su precio base.
+- **[servicios.html](html/servicios.html):** tabla responsiva (`div.tabla-contenedor > table`) con modalidades de envío y tarifas base.
+- **[sostenibilidad.html](html/sostenibilidad.html):** tarjetas ASG con etiquetas (`span.badge.ambiental` / `span.badge.social`), tabla de indicadores de impacto (`table.tabla-asg`) y caja de conclusión (`div.conclusion-box`).
+- **[pedidos-consultas.html](html/pedidos-consultas.html):** tabla de viajes activos con insignias de estado (`span.estado.en-camino`, `.entregado`, `.programado`), lista numerada de pasos (`ol.pasos`), formulario completo de pedidos (`form.formulario`), bloques de cobertura geográfica (`div.cobertura > article.zona`) y acordeón nativo de preguntas frecuentes (`div.faq > details > summary`).
+- **[contacto.html](html/contacto.html):** tarjeta de datos de contacto y formulario con diseño oscuro (`section.card-contacto-dark > form.formulario-dark`).
 
 ## Formularios
 
 | Página | Campo | Tipo HTML | Dato del RETO (tabla.columna o clase) |
 | --- | --- | --- | --- |
-| <contacto.html> | <email> | <email, required> | <usuario.email> |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | `nombre` | `text, required` | `cliente.nombre` / `pedido.cliente` |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | `email` | `email, required` | `cliente.email` |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | `telefono` | `tel, required` | `cliente.telefono` |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | `fecha` | `date, required` | `pedido.fecha_recogida` |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | `origen` | `text, required` | `viaje.origen` / `pedido.origen` |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | `destino` | `text, required` | `viaje.destino` / `pedido.destino` |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | `tipo` | `select, required` | `pedido.tipo_mercancia` |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | `peso` | `number (min="1"), required` | `pedido.peso` |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | `bultos` | `number (min="1"), required` | `pedido.bultos` |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | `observaciones` | `textarea` | `pedido.observaciones` |
+| [pedidos-consultas.html](html/pedidos-consultas.html) | `privacidad` | `checkbox, required` | Aceptación legal (sin persistencia en BD) |
+| [contacto.html](html/contacto.html) | `nombre` | `text, required` | `consulta.nombre` |
+| [contacto.html](html/contacto.html) | `email` | `email, required` | `consulta.email` |
+| [contacto.html](html/contacto.html) | `telefono` | `tel` | `consulta.telefono` |
+| [contacto.html](html/contacto.html) | `mensaje` | `textarea, required` | `consulta.mensaje` |
+| [contacto.html](html/contacto.html) | `privacidad` | `checkbox, required` | Aceptación legal (sin persistencia en BD) |
 
 ## Accesibilidad y validación
 
 | Comprobación | Estado | Observaciones |
 | --- | --- | --- |
-| `lang` en `<html>` | <Sí / No> | |
-| `alt` en todas las imágenes | <Sí / No> | |
-| `<label>` en todos los campos | <Sí / No> | |
-| Un solo `<h1>` por página | <Sí / No> | |
-| Validador W3C sin errores | <Sí / No> | <Errores pendientes → pendientes.md> |
-| Lighthouse, accesibilidad | <0-100> | <Página analizada> |
+| `lang` en `<html>` | Sí | Todas las páginas incluyen `<html lang="es">`. |
+| `alt` en todas las imágenes | Sí | No se emplean etiquetas `<img>` en los HTML (solo `<link rel="icon">` para el favicon). |
+| `<label>` en todos los campos | No | En [pedidos-consultas.html](html/pedidos-consultas.html) todos tienen `<label for="...">`, pero en [contacto.html](html/contacto.html) los inputs solo usan `placeholder` sin `<label>` asociado. |
+| Un solo `<h1>` por página | Sí | Cada página contiene un único `<h1>` en `header.header`. |
+| Validador W3C sin errores | No | Pendiente añadir `<label>` en [contacto.html](html/contacto.html) y el enlace al favicon en [pedidos-consultas.html](html/pedidos-consultas.html) → [pendientes.md](pendientes.md). |
+| Lighthouse, accesibilidad | Pendiente | Ejecutar auditoría en navegador y anotar puntuación (0-100) por página. |
