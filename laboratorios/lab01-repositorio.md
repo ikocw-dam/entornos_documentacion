@@ -47,9 +47,9 @@ El resto de archivos de `docs/` y `evidencias/` se quedan con su plantilla hasta
 
 ## Checklist de autocorrección
 
-- [ ] La presentación del README la entiende alguien que no conoce el RETO.
-- [ ] No queda ningún texto entre `< >` en el README.
-- [ ] Todos los enlaces del índice abren un archivo (probadlos en la web del remoto, no solo en local).
-- [ ] La tabla de estructura dice dónde está realmente el código de cada módulo.
-- [ ] No se ha movido código que ya funcionaba.
-- [ ] `git status` está limpio y el tag `lab-01` aparece en el remoto.
+- [ x ] La presentación del README la entiende alguien que no conoce el RETO.
+- [ x ] No queda ningún texto entre `< >` en el README.
+- [ x ] Todos los enlaces del índice abren un archivo (probadlos en la web del remoto, no solo en local).
+- [ x ] La tabla de estructura dice dónde está realmente el código de cada módulo.
+- [ x ] No se ha movido código que ya funcionaba.
+- [ x ] `git status` está limpio y el tag `lab-01` aparece en el remoto.
