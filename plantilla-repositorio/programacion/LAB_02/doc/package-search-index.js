@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"m":"LAB_02","l":"com.reto.app"}];updateSearchResults();

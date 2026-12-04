@@ -1,1 +1,0 @@
-moduleSearchIndex = [{"l":"LAB_02"}];updateSearchResults();
