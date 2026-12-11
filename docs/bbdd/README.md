@@ -3,7 +3,8 @@
 - [Diagrama E-R](modelo-er.png)
 - [Modelo relacional](modelo-relacional.md)
 - [Diccionario de datos](diccionario-datos.md)
-- [Scripts SQL](../../bbdd/sql/Uranzu.sql)
+- [Script de esquema (DDL)](../../bbdd/sql/Uranzu.sql)
+- [Script de datos de prueba (DML)](../../bbdd/sql/02-datos-prueba.sql)
 
 ## Cómo reconstruir la base de datos
 
@@ -11,31 +12,25 @@ Requisitos: MySQL 8 o MariaDB 10, usuario con permiso para crear bases de datos.
 
 Desde la raíz del repositorio:
 
-1. Crear la base de datos vacía:
+1. Crear la base de datos y las tablas:
 
    ```bash
-   mysql -u root -p -e "CREATE DATABASE Uranzu;"
+   mysql -u root -p < bbdd/sql/Uranzu.sql
    ```
 
-2. Crear las tablas:
-
-   ```bash
-   mysql -u root -p Uranzu < bbdd/sql/01-esquema.sql
-   ```
-
-3. Cargar los datos de prueba:
+2. Cargar los datos de prueba:
 
    ```bash
    mysql -u root -p Uranzu < bbdd/sql/02-datos-prueba.sql
    ```
 
-4. Comprobar:
+3. Comprobar:
 
    ```bash
    mysql -u root -p Uranzu -e "SHOW TABLES;"
    ```
 
-  Deben aparecer las tablas: `Ciudades`, `Camioneros`, `Camiones`, `Viajes`, `Paquetes`, `Camioneros_Camiones`, `Camiones_Viajes`
+   Deben aparecer las tablas: `Ciudades`, `Camioneros`, `Camiones`, `Viajes`, `Paquetes`, `Camioneros_Camiones`, `Camiones_Viajes`
 
 ## Probado por
 
