@@ -44,22 +44,6 @@ Ejemplo genérico: cada equipo usa sus propias entidades.
 
 GitHub y GitLab dibujan diagramas Mermaid escritos dentro de un `.md`. La ventaja es que el diagrama queda versionado como texto y `git diff` muestra qué ha cambiado. Se escribe dentro de un bloque de código con el lenguaje `mermaid`:
 
-```mermaid
-erDiagram
-    USUARIO ||--o{ RESERVA : realiza
-    USUARIO {
-        int id_usuario PK
-        varchar nombre
-        varchar email UK
-        date fecha_alta
-    }
-    RESERVA {
-        int id_reserva PK
-        date fecha
-        int id_usuario FK
-    }
-```
-
 ## Plantillas que se rellenan
 
 - `docs/bbdd/README.md` (índice y guía de reconstrucción)

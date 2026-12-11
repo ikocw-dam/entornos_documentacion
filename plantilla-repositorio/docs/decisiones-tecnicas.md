@@ -14,16 +14,16 @@
 - **Decisión:** opción 2.
 - **Consecuencias:** la clase `InscripcionDAO` gestiona la tabla; la web necesita una página de inscripciones.
 
-## DT-02. <Título de la decisión>
+## DT-02. <Añadir diseño responsivo>
 
-- **Módulo:** <Programación / Bases de Datos / Lenguajes de Marcas>
-- **Fecha:** <...>
-- **Contexto:** <qué problema había que resolver>
+- **Módulo:** <Lenguaje de marcas>
+- **Fecha:** <11/12/2026>
+- **Contexto:** <El diseño no estaba adaptado para dispositivos móviles ya que empezamos diseñando la web para PC.>
 - **Alternativas consideradas:**
-  1. <alternativa descartada y por qué>
-  2. <alternativa elegida>
-- **Decisión:** <...>
-- **Consecuencias:** <qué implica para el resto del proyecto>
+  1. <Reajustar todo a mano con CSS.>
+  2. <Añadir un diseño responsivo.>
+- **Decisión:** <Añadir el diseño responsivo para que la página web pueda ser visualizada sin problemas en diferentes tamaños de pantalla>
+- **Consecuencias:** <Mejora de accesibilidad>
 
 ## DT-03. <Título de la decisión>
 
