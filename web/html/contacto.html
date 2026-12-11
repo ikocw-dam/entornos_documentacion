@@ -40,21 +40,25 @@
             <h2>¿Tiene alguna duda? Contáctenos.</h2>
             <form action="#" method="post" class="formulario-dark">
                 <div class="campo-linea">
+                    <label for="nombre">Nombre y Apellidos</label>
                     <input type="text" id="nombre" name="nombre" placeholder="Nombre y Apellidos" required>
                 </div>
                 <div class="campo-linea">
+                    <label for="email">Email</label>
                     <input type="email" id="email" name="email" placeholder="Email" required>
                 </div>
                 <div class="campo-linea">
+                    <label for="telefono">Número de Teléfono</label>
                     <input type="tel" id="telefono" name="telefono" placeholder="Número de Teléfono">
                 </div>
                 <div class="campo-linea">
+                    <label for="mensaje">Mensaje</label>
                     <textarea id="mensaje" name="mensaje" rows="4" placeholder="Mensaje" required></textarea>
                 </div>
                 <div class="seccion-privacidad">
                     <p class="titulo-privacidad">Política de Privacidad</p>
-                    <label class="checkbox-label">
-                        <input type="checkbox" name="privacidad" required>
+                    <label for="privacidad" class="checkbox-label">
+                        <input type="checkbox" id="privacidad" name="privacidad" required>
                         <span>He leído y acepto la política de privacidad. <a href="#">Leer Más</a></span>
                     </label>
                 </div>
