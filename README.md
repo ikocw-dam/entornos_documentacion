@@ -5,9 +5,9 @@ Este proyecto digitaliza y centraliza la gestión logística de Grupo Uranzu par
 ## Equipo
 
 | Integrante | Usuario Git | Responsabilidad principal |
+| --- | --- | --- |
 | Cristina Estebanez | CristinaEstebanez | BBDD / Coordinación |
-| Jon Alzaga | ikocw-dam | Programación / Web 
-
+| Jon Alzaga | ikocw-dam | Programación / Web |
 
 ## Índice de la documentación
 
@@ -21,35 +21,32 @@ Este proyecto digitaliza y centraliza la gestión logística de Grupo Uranzu par
 
 ## Estructura del repositorio
 
-<!-- Si vuestro código está en otras carpetas, corregid esta tabla. -->
-
 | Carpeta | Contenido |
 | --- | --- |
-| `programacion/` | Código fuente Java |
-| `bbdd/sql/` | Scripts SQL, numerados por orden de ejecución |
-| `web/` | Páginas HTML y hojas de estilo |
-| `docs/` | Documentación técnica |
-| `evidencias/` | Historiales Git, revisiones y auditoría |
+| `programacion/LAB_02/` | Código fuente Java organizado en los paquetes `com.reto.app`, `com.reto.modelo` y `com.reto.servicio` |
+| `bbdd/sql/` | Scripts SQL de creación de esquema (`01-esquema.sql` / `Uranzu.sql`) y datos de prueba (`02-datos-prueba.sql`) |
+| `web/` | Páginas HTML y hojas de estilo CSS del portal web |
+| `docs/` | Documentación técnica, Javadoc, trazabilidad y registro de decisiones |
+| `evidencias/` | Historiales Git, revisiones y capturas de auditoría (Lighthouse) |
 
 ## Cómo empezar
-
-<!-- LAB 05: completad este apartado con las dependencias reales. -->
 
 ### Requisitos
 
 | Herramienta | Versión | Para qué |
 | --- | --- | --- |
-| JDK | <21> | Compilar y ejecutar la aplicación |
-| <MySQL / MariaDB> | <8.0> | Base de datos |
-| <Conector JDBC> | <...> | Conexión de Java con la base de datos |
-| Navegador web | Actual | Ver la web |
+| JDK | 21 o superior (probado en JDK 27) | Compilar, ejecutar la aplicación Java y generar el Javadoc |
+| MySQL | 8.0 | Crear y consultar la base de datos relacional |
+| Conector JDBC | No requerido en v1.0 | La aplicación Java actual trabaja con almacenamiento en memoria (sin conexión activa a BD) |
+| Navegador web | Actual (Chrome, Edge, Firefox) | Visualizar el portal web y ejecutar auditorías Lighthouse |
 
 ### Orden de puesta en marcha
 
-1. Crear la base de datos: ver [guía de reconstrucción](docs/bbdd/README.md).
-2. <Abrir el proyecto Java en Eclipse y configurar la conexión en ...>
-3. <Abrir web/index.html en el navegador.>
+1. **Base de datos:** Ejecutar los scripts de `bbdd/sql/` en MySQL siguiendo la [guía de reconstrucción](docs/bbdd/README.md).
+2. **Aplicación Java:** Abrir el proyecto `programacion/LAB_02` en Eclipse (o compilar `src/com/reto/...`) y ejecutar la clase principal `com.reto.app.Main`.
+3. **Portal web:** Abrir `web/index.html` directamente en el navegador web (o mediante *Live Server* en VS Code).
 
 ### Dependencias entre partes
 
-<Qué parte necesita a cuál. Ejemplo: la aplicación Java no arranca sin la base de datos creada.>
+- **Ejecución independiente:** En la versión actual, cada módulo puede probarse de forma autónoma: la aplicación de consola Java gestiona los datos en memoria mediante colecciones estándar sin requerir el servidor MySQL levantado, y el portal web es estático (HTML5 y CSS3).
+- **Relación funcional:** Los tres módulos comparten las reglas de negocio y la estructura de entidades del proyecto, quedando preparada la futura integración entre la capa de servicios Java y el esquema relacional de MySQL.git add README.md
