@@ -1,8 +1,5 @@
 # Decisiones técnicas
 
-<!-- LAB 05: tres decisiones, mejor de módulos distintos. Cada una con al menos
-     una alternativa real descartada. El ejemplo DT-01 es orientativo: sustituidlo. -->
-
 ## DT-01. Tabla intermedia para usuarios y actividades
 
 - **Módulo:** Bases de Datos
