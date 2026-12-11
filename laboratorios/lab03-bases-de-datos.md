@@ -78,10 +78,10 @@ erDiagram
 
 ## Checklist de autocorrección
 
-- [ ] El DER coincide con las tablas que existen hoy en la base de datos.
-- [ ] Cada relación tiene su cardinalidad explicada con una frase en los dos sentidos.
-- [ ] Todas las tablas del esquema aparecen en el diccionario, con todas sus columnas.
-- [ ] Cada FK dice a qué tabla apunta y qué ocurre al borrar.
-- [ ] Los scripts se ejecutan en orden sin errores sobre una base vacía.
-- [ ] Alguien del equipo que no escribió la guía ha reconstruido la base siguiendo solo la guía.
-- [ ] No hay contraseñas reales en los scripts ni en la documentación.
+- [ x ] El DER coincide con las tablas que existen hoy en la base de datos.
+- [ x ] Cada relación tiene su cardinalidad explicada con una frase en los dos sentidos.
+- [ x ] Todas las tablas del esquema aparecen en el diccionario, con todas sus columnas.
+- [ x ] Cada FK dice a qué tabla apunta y qué ocurre al borrar.
+- [ x ] Los scripts se ejecutan en orden sin errores sobre una base vacía.
+- [ x ] Alguien del equipo que no escribió la guía ha reconstruido la base siguiendo solo la guía.
+- [ x ] No hay contraseñas reales en los scripts ni en la documentación.
