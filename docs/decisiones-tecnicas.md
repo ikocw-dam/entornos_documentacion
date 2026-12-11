@@ -19,7 +19,7 @@
 - **Alternativas consideradas:**
   1. Reajustar todo a mano con CSS.
   2. Añadir un diseño responsivo.
-- **Decisión:** Añadir el diseño responsivo para que la página web pueda ser visualizada sin problemas en diferentes tamaños de pantalla.
+- **Decisión:** Opción 2: añadir el diseño responsivo para que la página web pueda ser visualizada sin problemas en diferentes tamaños de pantalla.
 - **Consecuencias:** Mejora de accesibilidad.
 
 ## DT-03. Uso del validador
@@ -28,7 +28,7 @@
 - **Fecha:** 11/12/2026
 - **Contexto:** La tarea requería revisar la página web usando un validador para ver si esta necesitaba cambios o había algún error.
 - **Alternativas consideradas:**
-  1. Utilizar otro recurso de revisión.
+  1. Utilizar un recurso de revisión.
   2. Preguntarle a la IA.
-- **Decisión:** Hemos usado la página Nu HTML Checker para validar cada uno de los apartados del nav individualmente. No nos ha salido ningún mensaje de error o feedback para cambiar algo. Hemos adjuntado las capturas con los resultados de cada validación.
+- **Decisión:** Opción 1: hemos usado la página Nu HTML Checker para validar cada uno de los apartados del nav individualmente. No nos ha salido ningún mensaje de error o feedback para cambiar algo. Hemos adjuntado las capturas con los resultados de cada validación.
 - **Consecuencias:** Nos aseguramos de que la página web es funcional.
