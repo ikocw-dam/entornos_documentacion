@@ -15,7 +15,7 @@ Desde la raíz del repositorio:
 1. Crear la base de datos y las tablas:
 
    ```bash
-   mysql -u root -p < bbdd/sql/Uranzu.sql
+   mysql -u root -p < bbdd/sql/01-esquema.sql
    ```
 
 2. Cargar los datos de prueba:
