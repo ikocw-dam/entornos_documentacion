@@ -3,7 +3,7 @@
 - [Diagrama E-R](modelo-er.png)
 - [Modelo relacional](modelo-relacional.md)
 - [Diccionario de datos](diccionario-datos.md)
-- [Script de esquema (DDL)](../../bbdd/sql/Uranzu.sql)
+- [Script de esquema (DDL)](../../bbdd/sql/01-esquema.sql)
 - [Script de datos de prueba (DML)](../../bbdd/sql/02-datos-prueba.sql)
 
 ## Cómo reconstruir la base de datos
@@ -34,6 +34,6 @@ Desde la raíz del repositorio:
 
 ## Probado por
 
-| Fecha | Quién | Resultado |
-| --- | --- | --- |
-| 2026-11-30 | Jon | Reconstruida sin errores |
+| Persona | Entorno | Fecha | Resultado |
+| --- | --- | --- | --- |
+| Cristina Estebanez | MySQL 8.0 (reconstrucción limpia desde `01-esquema.sql` y `02-datos-prueba.sql`) | DD/MM/2026 | Correcto (tablas y datos cargados sin errores) |
