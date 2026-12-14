@@ -32,8 +32,8 @@ Desde la raíz del repositorio:
 
    Deben aparecer las tablas: `Ciudades`, `Camioneros`, `Camiones`, `Viajes`, `Paquetes`, `Camioneros_Camiones`, `Camiones_Viajes`
 
+
 ## Probado por
 
 | Persona | Entorno | Fecha | Resultado |
-| --- | --- | --- | --- |
-| Cristina Estebanez | MySQL 8.0 (reconstrucción limpia desde `01-esquema.sql` y `02-datos-prueba.sql`) | DD/MM/2026 | Correcto (tablas y datos cargados sin errores) |
+| Cristina Estebanez | MySQL 8.0 (reconstrucción limpia desde `01-esquema.sql` y `02-datos-prueba.sql`) | 14/12/2026 | Correcto (tablas y datos cargados sin errores). |
